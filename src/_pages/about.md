@@ -247,7 +247,7 @@ I worked as part of the leader team in t&do and I have employed 10 developers wh
 
 We developed a process purely kanban based task and assignment management, paired programming, no-estimates, and with no pull-requests. In the process we used, all quality gates are 100% automated and the `main` branch is kept in an always shippable state with roughly 250 commits per week. Our release and deployment process was based solely on Semantic Version labels and automation of entirely individually releasable components based on deployment manifests. We measured on DORA metrics in real-time And we had even built and released a substantial portfolio of open source GitHub Extensions and Callable Workflows for anyone to adopt freely.
 
-### 2026: —
+### 2026:— Mind over Machine - The Regenerative Software Foundation
 
 Since the summer of 2026 I have been the director of "Mind over Machine - The Regenerative Software Foundation". A non-profit foundation combining a think tank, a laboratory, and a community of practice. With the mission to explore and share regenerative approaches to software development that create a net positive long-term value for people and humanity.
 
