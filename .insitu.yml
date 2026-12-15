@@ -1,0 +1,149 @@
+# .insitu.yml - minimal TakT-ready setup
+
+defaults:
+  die-on-error: true
+  timeout: 5m
+  verbose: false
+
+inventory:
+  - id: gh-auth
+    name: GitHub Authentication
+    command: gh auth status
+
+  - id: install-gh-insitu
+    name: Install gh-insitu
+    command: gh extension install devx-cafe/gh-insitu
+
+  - id: install-gh-tt
+    name: Install gh-tt
+    command: gh extension install devx-cafe/gh-tt
+
+  - id: install-takt-shortcuts
+    name: Install TakT shortcuts
+    command: |
+      gh alias set workon '!gh tt workon "$@"' --clobber
+      gh alias set wrapup '!gh tt wrapup "$@"' --clobber
+      gh alias set deliver '!gh tt deliver "$@"' --clobber
+      gh alias set semver '!gh tt semver "$@"' --clobber
+
+  - id: safe-repo
+    name: Mark repository as safe for git operations
+    command: git config --global --add safe.directory "$(pwd)"
+
+  - id: gpg
+    name: GPG setup
+    command: .devcontainer/gpg-auth.sh
+
+  - id: repo-gitconfig
+    name: Use repo-root .gitconfig for consistent git settings
+    command: |
+      git config --local --get include.path | grep -e ../.gitconfig >/dev/null 2>&1 || \
+      git config --local --add include.path ../.gitconfig
+
+  - id: cspell
+    name: Run cspell
+    command: cspell
+
+  - id: markdownlint
+    name: Run markdownlint
+    command: markdownlint-cli2
+
+  - id: prettier
+    name: Run prettier
+    command: prettier --check .
+
+  - id: "install-markdownlint"
+    name: "Install markdownlint-cli2"
+    command: |
+      command -v markdownlint-cli2
+      if [ $? -ne 0 ]; then
+        npm install -g markdownlint-cli2
+      fi
+
+  - id: "install-prettier"
+    name: "Install prettier"
+    command: |
+      command -v prettier
+      if [ $? -ne 0 ]; then
+        npm install -g prettier
+      fi
+
+  - id: "install-remote-astro-theme"
+    name: "Install remote-astro-theme"
+    command: |
+      command -v remote-astro-theme
+      if [ $? -ne 0 ]; then
+        npm install -g @mindovermachine-dev/remote-astro-theme
+      fi
+
+  - id: "install-cspell"
+    name: "Install cspell"
+    command: |
+      command -v cspell
+      if [ $? -ne 0 ]; then
+        npm install -g cspell @cspell/dict-da-dk
+      fi
+
+  - id: "fix-markdown"
+    name: "Fix all fixable markdown issues"
+    command: |
+      markdownlint-cli2 --fix
+
+  - id: "fix-prettier"
+    name: "Fix all fixable prettier issues"
+    command: |
+      prettier --write .
+
+  - id: build
+    name: Run build + check
+    command: |
+      bundle exec rake jekyll:build
+      bundle exec rake proofer:check
+
+  - id: "bundle-install"
+    name: "Install bundle dependencies"
+    command: |
+      bundle config set frozen true
+      bundle install
+
+waves:
+  - id: post-create
+    name: Dev Container Post Create
+    parallel: true
+    checks:
+      - gh-auth
+      - install-markdownlint
+      - install-cspell
+      - install-gh-insitu
+      - install-gh-tt
+      - install-takt-shortcuts
+      - safe-repo
+      - repo-gitconfig
+      - bundle-install
+      - gpg
+
+  - id: "prep-runner"
+    name: "Run to prepare GitHub runner"
+    parallel: true
+    checks:
+      - gh-auth
+      - install-gh-insitu
+      - repo-gitconfig
+      - install-markdownlint
+      - install-cspell
+      - bundle-install
+
+  - id: trunk-worthy
+    name: Minimum quality checks before commit
+    parallel: true
+    checks:
+      - cspell
+      - markdownlint
+      - build
+
+  - id: "fix-all"
+    name: "Fix anything that can be fixed automatically"
+    parallel: true
+    checks:
+      - "fix-markdown"
+      - "cspell"

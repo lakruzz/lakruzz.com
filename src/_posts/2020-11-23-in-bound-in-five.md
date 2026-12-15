@@ -117,7 +117,7 @@ In my former company, where I worked as the acting CMO, we came up with another 
 
 ## Build - Measure - Learn
 
-Striving for “Good enough” is justified in the concept of Minimal Viable Products (MVP). A concept that was first introduced by Eric Rice in his book [“The Lean Startup”](https://theleanstartup.com/book){: target="_blank"}. In the same book he also introduced the Build - Measure - Learn cycle. As Rice’s book title implies, these concepts are closely related to lean principles.
+Striving for “Good enough” is justified in the concept of Minimal Viable Products (MVP). A concept that was first introduced by Eric Rice in his book “The Lean Startup”. In the same book he also introduced the Build - Measure - Learn cycle. As Rice’s book title implies, these concepts are closely related to lean principles.
 
 Eric Rice has an interesting concept that he repeats over and over: _“We don’t develop products, we develop customers”_. This is also in-bound marketing wisdom, where we strive to strengthen our relations, our community and our brand. Rice’s point is that it’s the feedback from our encounters with our audience or community that drives us. In a process based on the hamster wheel of Build - Measure - Learn iterations the cycle is this:
 

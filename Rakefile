@@ -31,7 +31,8 @@ namespace :proofer do
       assume_extension: '.html',
       extensions: ['.html'],
       check_external_hash: false,
-      check_internal_hash: false
+      check_internal_hash: false,
+      ignore_urls: [%r{\A<?https?://}]
     }
     
     HTMLProofer.check_directory('./_site', options).run

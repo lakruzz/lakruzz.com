@@ -39,7 +39,9 @@ As a business developer I’m a profound advocate of in-bound marketing concepts
 
 I have worked as a mentor, advisor and board member to several early startups. Both in the pre-seed phase and beyond. I have sold off a company of my own and I therefore also have hands-on experience of the internal workings of a company acquisition. I have been a member of the Danish Business Angels and I have attended their highly recommended course in startup investments. I’ve collaborated on various occasions with VCs and I invest in Nordic scaleups myself. I have a profound understanding and insight in the startup ecosystem.
 
-My latest endeavour was as a group lead to a lean software development team of 10 developers. I built this team and developed this business from scratch over just 12 months. We build GxP grade software deliveries mainly to companies in the manufacturing industry.
+For a couple of years I was as a group lead to a lean software development team of 10 developers. I built this team and developed this business from scratch over just 12 months. We build GxP grade software deliveries mainly to companies in the manufacturing industry.
+
+Since the summer of 2026 I have the director of "Mind over Machine - The Regenerative Software Foundation". A non-profit foundation combining a think tank, a laboratory, and a community of practice. With the to explore and share regenerative approaches to software development that create a net positive long-term value for people and humanity.
 
 The path I’ve followed has brought me to a position where I have a unique, and very broad understanding of both Business Development, Product Development, Software Development, the Startup ecosystem — but most importantly I believe in people and I find great pleasure in constantly exploring the right balance between leadership, didactics and coaching.
 
@@ -63,14 +65,15 @@ I don’t use X, Facebook, Instagram, Reddit, Substack etc much and I don’t ev
 ### Writings
 
 - [LinkedIn Articles](https://www.linkedin.com/in/lakruzz/detail/recent-activity/posts/){: target="_blank"} and [LinkedIn Posts](https://www.linkedin.com/in/lakruzz/recent-activity/all/){: target="_blank"}
-- Inc inc context [blogs](https://www.inc-inc.dk/stories/){: target="_blank"} (inc inc was an incubator company I ran for a couple of yes)
 - Personal blog [www.lakruzz.com](https://www.lakruzz.com){: target="_blank"} (the blog I’m currently giving most attentions)
+- Mind over Machine [Writings](https://www.mindovermachine.dk/writings)
 
 ### Speaks
 
 I’ve done a ton of technical speaking, inspirational talks and key notes. Some of them are recorded and available, but in my own opinion these talks are meant to be encounters with people. Often the quality of the recordings lack quite a bit in professionalism and it takes away the entertainment. The criteria for sharing should be “entertaining”. I believe these ones are:
 
-- [Guns, lots of guns - there’s no silver bullet!](https://www.youtube.com/watch?v=7IB2cN1iI4A) Lars Kruse GOTO 2022 (76+K shows)
+- [OSS Stewardship rollen under EU's Cyber Resilience Act](https://videos.ida.dk/media/OSS%20Stewardship%20rollen%20under%20EUs%20Cyber%20Resilience%20Act/1_hci590br){: target="_blank"} Driving IT 2025
+- [Guns, lots of guns - there’s no silver bullet!](https://www.youtube.com/watch?v=7IB2cN1iI4A){: target="_blank"} Lars Kruse GOTO 2022 (76+K shows)
 - [DevOps for Entrepreneurs](https://www.youtube.com/watch?v=3vYuaU44E0s){: target="_blank"} Talk at DevOpsDays Aarhus, 2022.
 - [Dr. Kübler Ross' 5 Stages of Grief Applied to the Process of Adopting DevOps](https://www.youtube.com/watch?v=Dja3ry_6Qbk){: target="_blank"} - Lightning talk at DevOpsDays CPH, 2018.
 
@@ -165,7 +168,7 @@ During my time in Praqma I developed several partnerships (on my plate was Docke
 
 I established an exclusive alliance of Praqma customers - referred to as “The CoDe Alliance“ counting members such as Volvo, Grundfos, Danfoss, Siemens, Vestas, Atmel, MAN Diesel & Turbo, Yxlon, Kamstrup. The alliance was jointly exploring and sharing Continuous  Delivery and DevOps concepts and sponsored joint Open Source projects - Everything from Gradle extensions, Jenkins Plugins, Git extensions, Atlassian extensions.
 
-As part of our talent development program in Praqma, I have hosted more than 30 interns since the beginning in 2007 - typically in 3 month internships. We have released quite a handful of open source products on that account.
+As part of our talent development program in Praqma, I have hosted more than 50 interns since the beginning in 2007 - typically in 3 month internships. We have released quite a handful of open source products on that account.
 
 In 2016 we launched the first Continuous Delivery Academy - a 5 day free summer-school program for graduate students within IT. Teaching them Git, GitHub, Docker, Jenkins and agile task management. Since the first launch we have executed the academy in collaboration with universities in Copenhagen, Gothenburg, Oslo, Trondheim, Odense, Aarhus, Lund  - we have been in contact with literally hundreds of graduate students and combined with our internships we have used it as a platform of recruitment of close to 20% of all the employments in Praqma.  
 
@@ -243,3 +246,11 @@ In November 2023 I joined The Tech Collective, a tech consultancy initiated and 
 I worked as part of the leader team in t&do and I have employed 10 developers who were all fully occupied with customer facing software product deliveries. We built GxP grade software for large industries. I was the people manager for the majority of the employees in the team and I worked with the team every day, committing code to production regularly.
 
 We developed a process purely kanban based task and assignment management, paired programming, no-estimates, and with no pull-requests. In the process we used, all quality gates are 100% automated and the `main` branch is kept in an always shippable state with roughly 250 commits per week. Our release and deployment process was based solely on Semantic Version labels and automation of entirely individually releasable components based on deployment manifests. We measured on DORA metrics in real-time And we had even built and released a substantial portfolio of open source GitHub Extensions and Callable Workflows for anyone to adopt freely.
+
+### 2026: —
+
+Since the summer of 2026 I have been the director of "Mind over Machine - The Regenerative Software Foundation". A non-profit foundation combining a think tank, a laboratory, and a community of practice. With the mission to explore and share regenerative approaches to software development that create a net positive long-term value for people and humanity.
+
+The first two projects in the foundation has been to establish and serve the role as OSS Steward, in a capacity comparable to the one served by internationally acclaimed software foundations like _Linux Foundation_, _Free Software Foundation_, _Apache Foundation_ etc.
+
+And secondly to explore and develop a safe and responsible utilization of AI agents in software development. By enabling humans software developers and agentic AI to work collaboratively in software projects through keeping humans either _in-the-loop_ or _on-the-loop_ and hereby utilizing the full potential of AI without jeopardizing software quality or Developer Experience and simultaneously enabling compliance with regulartory rulesets in environments where that is a requirement.
